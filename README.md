@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <p align="center">
-  <a href="https://github.com/karadzabayezit">
+  <a href="https://github.com/karadzabaezit">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=4000&pause=2000&color=FFFFFF&center=true&vCenter=true&width=600&&lines=Frontend+Developer;React+%7C+Next.js+%7C+TypeScript;Clean+Code+%7C+Performance+%7C+UX&background=1e3c72DD" />
   </a>
 </p>
@@ -40,8 +40,8 @@ I specialize in **ReactJS / VueJS / Next.js / TypeScript**, and love working on 
 ## 📊 GitHub Stats  
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=karadzabayezit&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=karadzabayezit&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=karadzabaezit&show_icons=true&theme=tokyonight&hide_border=true" height="150" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=karadzabaezit&theme=tokyonight&hide_border=true" height="150" />
 </p>
 
 ---
